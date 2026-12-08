@@ -142,7 +142,7 @@ export default function ComplaintsPage() {
               {isAdmin && (
                 <div className="space-y-2">
                   <Label className="text-gray-700 font-medium">Tenant (Assign Complaint To)</Label>
-                  <Select value={selectedTenant} onValueChange={setSelectedTenant}>
+                  <Select value={selectedTenant} onValueChange={(v) => setSelectedTenant(v ?? "")}>
                     <SelectTrigger className="h-11 rounded-xl">
                       <SelectValue placeholder="Select a tenant" />
                     </SelectTrigger>
@@ -157,7 +157,7 @@ export default function ComplaintsPage() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label className="text-gray-700 font-medium">Category</Label>
-                  <Select value={category} onValueChange={setCategory}>
+                  <Select value={category} onValueChange={(v) => setCategory(v ?? "")}>
                     <SelectTrigger className="h-11 rounded-xl">
                       <SelectValue placeholder="Select category" />
                     </SelectTrigger>
@@ -172,7 +172,7 @@ export default function ComplaintsPage() {
                 </div>
                 <div className="space-y-2">
                   <Label className="text-gray-700 font-medium">Priority</Label>
-                  <Select value={priority} onValueChange={setPriority}>
+                  <Select value={priority} onValueChange={(v) => setPriority(v ?? "")}>
                     <SelectTrigger className="h-11 rounded-xl">
                       <SelectValue placeholder="Select priority" />
                     </SelectTrigger>

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card"
 import { Button } from "@/components/ui/button"
 import { Badge } from "@/components/ui/badge"
-import { Wallet, AlertCircle, BellRing, FileText, ArrowRight, ShieldCheck, Clock, TrendingUp, CalendarDays, ChevronRight, IndianRupee, Users, Megaphone, Loader2 } from "lucide-react"
+import { Car, Wallet, AlertCircle, BellRing, FileText, ArrowRight, ShieldCheck, Clock, TrendingUp, CalendarDays, ChevronRight, IndianRupee, Users, Megaphone, Loader2 } from "lucide-react"
 
 type DashboardData = {
   user: { name: string; unit: string; block: string; leaseEnd: string }

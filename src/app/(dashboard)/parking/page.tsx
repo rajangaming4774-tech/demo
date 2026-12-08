@@ -129,7 +129,7 @@ export default function ParkingPage() {
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
                   <Label className="text-sm font-semibold text-gray-700">Tenant</Label>
-                  <Select value={selectedTenant} onValueChange={setSelectedTenant}>
+                  <Select value={selectedTenant} onValueChange={(v) => setSelectedTenant(v ?? "")}>
                     <SelectTrigger className="h-11 rounded-xl"><SelectValue placeholder="Select tenant" /></SelectTrigger>
                     <SelectContent>
                       {tenants.map(t => (
@@ -140,7 +140,7 @@ export default function ParkingPage() {
                 </div>
                 <div className="space-y-2">
                   <Label className="text-sm font-semibold text-gray-700">Slot</Label>
-                  <Select value={selectedSlot} onValueChange={setSelectedSlot}>
+                  <Select value={selectedSlot} onValueChange={(v) => setSelectedSlot(v ?? "")}>
                     <SelectTrigger className="h-11 rounded-xl"><SelectValue placeholder="Available slots" /></SelectTrigger>
                     <SelectContent>
                       {availableSlots.length === 0 && <SelectItem value="none" disabled>No slots available</SelectItem>}
@@ -163,7 +163,7 @@ export default function ParkingPage() {
                 </div>
                 <div className="space-y-2">
                   <Label className="text-sm font-semibold text-gray-700">Vehicle Type</Label>
-                  <Select value={vehicleType} onValueChange={setVehicleType}>
+                  <Select value={vehicleType} onValueChange={(v) => setVehicleType(v ?? "")}>
                     <SelectTrigger className="h-11 rounded-xl"><SelectValue placeholder="Type" /></SelectTrigger>
                     <SelectContent>
                       <SelectItem value="Car">Car</SelectItem>
